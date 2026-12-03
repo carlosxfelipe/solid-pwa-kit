@@ -1232,6 +1232,10 @@ button,
   .snackbar-host {
     bottom: 24px;
   }
+
+  body:has(.nav-rail) .snackbar-host {
+    left: calc(220px + 16px);
+  }
 }
 
 .snackbar {
@@ -1240,13 +1244,14 @@ button,
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-width: 260px;
-  max-width: 440px;
-  padding: 12px 16px;
-  border-radius: 12px;
+  width: 100%;
+  min-width: 280px;
+  max-width: 480px;
+  padding: 14px 18px;
+  border-radius: 14px;
   background-color: var(--md-inverse-surface);
   color: var(--md-on-inverse-surface);
-  font-size: 14px;
+  font-size: 15px;
   box-shadow: 0 8px 24px rgb(0 0 0 / 24%);
 }
 
@@ -1254,7 +1259,9 @@ button,
   border: none;
   background: transparent;
   color: var(--md-inverse-primary);
+  font-size: 14px;
   font-weight: 700;
+  padding: 4px 8px;
   cursor: pointer;
 }
 
